@@ -1,0 +1,16 @@
+# Journey to Become a Network Engineer and IT Support Engineer
+
+My daily learning journey — one topic per day, from zero to expert.
+Each lesson is a PDF in simple English, with everyday examples, practice exercises and a short quiz.
+
+## Lessons
+
+| Day | Date | Topic | PDF |
+|-----|------|-------|-----|
+| 1 | 25 Nov 2026 | OSI Model — from zero to expert | [lessons/day-01-osi-model.pdf](lessons/day-01-osi-model.pdf) |
+| 2 | 26 Nov 2026 | TCP/IP model & how it maps to OSI | coming |
+| 3 | 27 Nov 2026 | IP addressing — IPv4, classes, public vs private | coming |
+| 4 | 28 Nov 2026 | Subnetting step by step with examples | coming |
+| 5 | 29 Nov 2026 | IPv6 basics | coming |
+
+More lessons follow daily: DNS, DHCP, TCP vs UDP, Ethernet & switches, routing, VLANs, Wi-Fi, cables, troubleshooting, Windows, Active Directory, printers, Outlook, hardware, security, VPN, helpdesk ticketing and interview questions.
