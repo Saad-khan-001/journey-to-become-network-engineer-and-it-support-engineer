@@ -7,7 +7,7 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 
 | Day | Date | Topic | PDF |
 |-----|------|-------|-----|
-| 1 | 25 Nov 2026 | OSI Model — from zero to expert | [lessons/day-01-osi-model.pdf](lessons/day-01-osi-model.pdf) |
+| 1 | 25 Nov 2026 | OSI Model — from zero to expert | [lessons/osi-model-complete-guide.pdf](lessons/osi-model-complete-guide.pdf) |
 | 2 | 26 Nov 2026 | TCP/IP model & how it maps to OSI | coming |
 | 3 | 27 Nov 2026 | IP addressing — IPv4, classes, public vs private | coming |
 | 4 | 28 Nov 2026 | Subnetting step by step with examples | coming |
