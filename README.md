@@ -8,8 +8,8 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | Day | Date | Topic | PDF |
 |-----|------|-------|-----|
 | 1 | 25 Nov 2026 | OSI Model — from zero to expert | [lessons/osi-model-complete-guide.pdf](lessons/osi-model-complete-guide.pdf) |
-| 2 | 26 Nov 2026 | TCP/IP model & how it maps to OSI | coming |
-| 3 | 27 Nov 2026 | IP addressing — IPv4, classes, public vs private | coming |
+| 2 | 26 Nov 2026 | TCP/IP model & how it maps to OSI | [lessons/day-02-tcp-ip-model.pdf](lessons/day-02-tcp-ip-model.pdf) |
+| 3 | 27 Nov 2026 | IP addressing — IPv4, classes, public vs private | [lessons/day-03-ip-addressing.pdf](lessons/day-03-ip-addressing.pdf) |
 | 4 | 28 Nov 2026 | Subnetting step by step with examples | coming |
 | 5 | 29 Nov 2026 | IPv6 basics | coming |
 
