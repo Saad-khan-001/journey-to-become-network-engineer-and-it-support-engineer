@@ -18,7 +18,8 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 6 | 30 Nov 2026 | DNS — how names become IP addresses | [lessons/day-06-dns.pdf](lessons/day-06-dns.pdf) |
 | 7 | 1 Dec 2026 | DHCP — how devices get an IP automatically | [lessons/day-07-dhcp.pdf](lessons/day-07-dhcp.pdf) |
 | 8 | 2 Dec 2026 | TCP vs UDP deep dive + ports | [lessons/day-08-tcp-vs-udp.pdf](lessons/day-08-tcp-vs-udp.pdf) |
-| 9 | 3 Dec 2026 | Ethernet, MAC addresses & switches | coming |
+| 9 | 3 Dec 2026 | Ethernet, MAC addresses & switches | [lessons/day-09-ethernet-mac-switches.pdf](lessons/day-09-ethernet-mac-switches.pdf) |
+| 10 | 4 Dec 2026 | Routers & Routing Basics | coming |
 
 
 More lessons follow daily: DHCP, TCP vs UDP, Ethernet & switches, routing, VLANs, Wi-Fi, cables, troubleshooting, Windows, Active Directory, printers, Outlook, hardware, security, VPN, helpdesk ticketing and interview questions.
