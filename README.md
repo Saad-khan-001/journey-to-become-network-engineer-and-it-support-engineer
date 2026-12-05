@@ -20,7 +20,8 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 8 | 2 Dec 2026 | TCP vs UDP deep dive + ports | [lessons/day-08-tcp-vs-udp.pdf](lessons/day-08-tcp-vs-udp.pdf) |
 | 9 | 3 Dec 2026 | Ethernet, MAC addresses & switches | [lessons/day-09-ethernet-mac-switches.pdf](lessons/day-09-ethernet-mac-switches.pdf) |
 | 10 | 4 Dec 2026 | Routers & Routing Basics | [lessons/day-10-routers-routing.pdf](lessons/day-10-routers-routing.pdf) |
-| 11 | 5 Dec 2026 | VLANs | coming |
+| 11 | 5 Dec 2026 | VLANs | [lessons/day-11-vlans.pdf](lessons/day-11-vlans.pdf) |
+| 12 | 6 Dec 2026 | Wi-Fi — standards, channels, security WPA2/WPA3 | coming |
 
 
 More lessons follow daily: DHCP, TCP vs UDP, Ethernet & switches, routing, VLANs, Wi-Fi, cables, troubleshooting, Windows, Active Directory, printers, and more.
