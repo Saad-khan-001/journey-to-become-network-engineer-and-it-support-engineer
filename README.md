@@ -22,7 +22,8 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 10 | 4 Dec 2026 | Routers & Routing Basics | [lessons/day-10-routers-routing.pdf](lessons/day-10-routers-routing.pdf) |
 | 11 | 5 Dec 2026 | VLANs | [lessons/day-11-vlans.pdf](lessons/day-11-vlans.pdf) |
 | 12 | 6 Dec 2026 | Wi-Fi — standards, channels, security WPA2/WPA3 | [lessons/day-12-wifi.pdf](lessons/day-12-wifi.pdf) |
-| 13 | 7 Dec 2026 | Network cables & connectors (copper, fiber, crimping) | coming |
+| 13 | 7 Dec 2026 | Network cables & connectors (copper, fiber, crimping) | [lessons/day-13-cables-connectors.pdf](lessons/day-13-cables-connectors.pdf) |
+| 14 | 8 Dec 2026 | Network troubleshooting — ping, tracert, ipconfig, nslookup | coming |
 
 
 More lessons follow daily: DHCP, TCP vs UDP, Ethernet & switches, routing, VLANs, Wi-Fi, cables, troubleshooting, Windows, Active Directory, printers, and more.
