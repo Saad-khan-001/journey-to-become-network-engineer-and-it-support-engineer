@@ -1,11 +1,14 @@
 # Journey to Become a Network Engineer and IT Support Engineer
 
 
+
 My daily learning journey — one topic per day, from zero to expert.
 Each lesson is a PDF in simple English, with everyday examples, practice exercises and a short quiz.
 
 
+
 ## Lessons
+
 
 
 | Day | Date | Topic | PDF |
@@ -23,7 +26,8 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 11 | 5 Dec 2026 | VLANs | [lessons/day-11-vlans.pdf](lessons/day-11-vlans.pdf) |
 | 12 | 6 Dec 2026 | Wi-Fi — standards, channels, security WPA2/WPA3 | [lessons/day-12-wifi.pdf](lessons/day-12-wifi.pdf) |
 | 13 | 7 Dec 2026 | Network cables & connectors (copper, fiber, crimping) | [lessons/day-13-cables-connectors.pdf](lessons/day-13-cables-connectors.pdf) |
-| 14 | 8 Dec 2026 | Network troubleshooting — ping, tracert, ipconfig, nslookup | coming |
+| 14 | 8 Dec 2026 | Network troubleshooting — ping, tracert, ipconfig, nslookup | [lessons/day-14-network-troubleshooting.pdf](lessons/day-14-network-troubleshooting.pdf) |
 
 
-More lessons follow daily: DHCP, TCP vs UDP, Ethernet & switches, routing, VLANs, Wi-Fi, cables, troubleshooting, Windows, Active Directory, printers, and more.
+
+More lessons follow daily: Day 15 is coming — Windows basics for IT support: users, files, permissions.
