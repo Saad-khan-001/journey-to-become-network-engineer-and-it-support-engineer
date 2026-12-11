@@ -26,6 +26,7 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 14 | 8 Dec 2026 | Network troubleshooting — ping, tracert, ipconfig, nslookup | [lessons/day-14-network-troubleshooting.pdf](lessons/day-14-network-troubleshooting.pdf) |
 | 15 | 9 Dec 2026 | Windows basics for IT support — users, files, permissions | [lessons/day-15-windows-basics.pdf](lessons/day-15-windows-basics.pdf) |
 | 16 | 10 Dec 2026 | Active Directory basics | [lessons/day-16-active-directory.pdf](lessons/day-16-active-directory.pdf) |
+| 17 | 11 Dec 2026 | Printer problems & fixing | [lessons/day-17-printer-problems.pdf](lessons/day-17-printer-problems.pdf) |
 
 
-More lessons follow daily: Day 17 is coming — Printer problems & fixing.
+More lessons follow daily: Day 18 is coming.
