@@ -27,6 +27,7 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 15 | 9 Dec 2026 | Windows basics for IT support — users, files, permissions | [lessons/day-15-windows-basics.pdf](lessons/day-15-windows-basics.pdf) |
 | 16 | 10 Dec 2026 | Active Directory basics | [lessons/day-16-active-directory.pdf](lessons/day-16-active-directory.pdf) |
 | 17 | 11 Dec 2026 | Printer problems & fixing | [lessons/day-17-printer-problems.pdf](lessons/day-17-printer-problems.pdf) |
+| 18 | 12 Dec 2026 | Email problems (Outlook) & fixing | [lessons/day-18-email-problems.pdf](lessons/day-18-email-problems.pdf) |
 
 
-More lessons follow daily: Day 18 is coming.
+More lessons follow daily: Day 19 (Microsoft Teams & Office problems) is coming.
