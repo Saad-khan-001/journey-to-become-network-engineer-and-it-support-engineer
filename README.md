@@ -1,12 +1,12 @@
 # Journey to Become a Network Engineer and IT Support Engineer
 
 
+
 My daily learning journey — one topic per day, from zero to expert.
 Each lesson is a PDF in simple English, with everyday examples, practice exercises and a short quiz.
 
 
 ## Lessons
-
 
 | Day | Date | Topic | PDF |
 |-----|------|-------|-----|
@@ -29,8 +29,8 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 17 | 11 Dec 2026 | Printer problems & fixing | [lessons/day-17-printer-problems.pdf](lessons/day-17-printer-problems.pdf) |
 | 18 | 12 Dec 2026 | Email problems (Outlook) & fixing | [lessons/day-18-email-problems.pdf](lessons/day-18-email-problems.pdf) |
 | 19 | 13 Dec 2026 | Microsoft Teams & Office problems | [lessons/day-19-teams-office-problems.pdf](lessons/day-19-teams-office-problems.pdf) |
+| 20 | 14 Dec 2026 | Computer hardware basics — CPU, RAM, disk, BIOS | [lessons/day-20-computer-hardware.pdf](lessons/day-20-computer-hardware.pdf) |
+| 21 | 15 Dec 2026 | Windows installation & drivers | [lessons/day-21-windows-installation-drivers.pdf](lessons/day-21-windows-installation-drivers.pdf) |
 
 
-More lessons follow daily: Day 20 (Computer hardware basics — CPU, RAM, disk, BIOS) is coming.
-
-
+More lessons follow daily: Day 22 is coming.
