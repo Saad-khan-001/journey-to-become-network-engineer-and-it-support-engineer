@@ -33,7 +33,8 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 21 | 15 Dec 2026 | Windows installation & drivers | [lessons/day-21-windows-installation-drivers.pdf](lessons/day-21-windows-installation-drivers.pdf) |
 | 22 | 16 Dec 2026 | Malware, antivirus & safe computing | [lessons/day-22-malware-antivirus.pdf](lessons/day-22-malware-antivirus.pdf) |
 | 23 | 17 Dec 2026 | Firewalls & basic network security | [lessons/day-23-firewalls-security.pdf](lessons/day-23-firewalls-security.pdf) |
+| 24 | 18 Dec 2026 | VPN basics | [lessons/day-24-vpn-basics.pdf](lessons/day-24-vpn-basics.pdf) |
 
-More lessons follow daily: Day 24 (VPN basics) is coming.
+More lessons follow daily: Day 25 (Ticketing & helpdesk) is coming.
 
 
