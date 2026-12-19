@@ -34,7 +34,7 @@ Each lesson is a PDF in simple English, with everyday examples, practice exercis
 | 22 | 16 Dec 2026 | Malware, antivirus & safe computing | [lessons/day-22-malware-antivirus.pdf](lessons/day-22-malware-antivirus.pdf) |
 | 23 | 17 Dec 2026 | Firewalls & basic network security | [lessons/day-23-firewalls-security.pdf](lessons/day-23-firewalls-security.pdf) |
 | 24 | 18 Dec 2026 | VPN basics | [lessons/day-24-vpn-basics.pdf](lessons/day-24-vpn-basics.pdf) |
+| 25 | 19 Dec 2026 | Ticketing & helpdesk — how IT support work flows | [lessons/day-25-ticketing-helpdesk.pdf](lessons/day-25-ticketing-helpdesk.pdf) |
+| 26 | 20 Dec 2026 | Interview questions & answers for IT support / network engineer | Coming |
 
-More lessons follow daily: Day 25 (Ticketing & helpdesk) is coming.
-
-
+More lessons follow daily: Day 26 (Interview questions & answers for IT support / network engineer) is coming.
